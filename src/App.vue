@@ -13,7 +13,7 @@
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <StudentProfile
-          avatar="https://placehold.co/150"
+          avatar="/src/assets/img/one.jpg"
           fullName="Alex Morgan"
           email="alex.m@edu.com"
           batch="2026-A"
